@@ -2,9 +2,9 @@ name: Amazon UI Tests
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "master" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "master" ]
   workflow_dispatch:  # Allows you to trigger the run manually from the GitHub UI
   schedule:
     - cron: '0 2 * * *'  # Runs nightly at 2:00 AM UTC to catch site changes
