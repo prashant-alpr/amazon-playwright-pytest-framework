@@ -11,7 +11,7 @@ on:
 
 jobs:
   playwright-amazon-tests:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     timeout-minutes: 15 # Failsafe to prevent hanging headed browsers from eating CI minutes
 
     steps:
