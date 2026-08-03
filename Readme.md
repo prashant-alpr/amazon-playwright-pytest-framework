@@ -7,7 +7,6 @@ An enterprise-grade UI automation framework built with **Python, Pytest, and Pla
 This project is structured using a strict **Page Object Model (POM)** and showcases solutions to common complex automation challenges:
 
 * **Dynamic Context Management:** Implements Playwright's `expect_page()` context managers to seamlessly intercept, capture, and switch execution states when Amazon forces search results into new browser tabs.
-* **Anti-Bot Mitigation:** Custom overrides for Playwright's `browser_context` (modifying the User-Agent and executing in headed mode with deliberate `slow_mo` delays) to bypass aggressive e-commerce scraping protections.
 * **Resilient Synchronization:** Avoids hard-coded sleeps (`time.sleep`) entirely. Utilizes Playwright's auto-waiting mechanisms and DOM state evaluations (e.g., waiting for dynamic cart counters to update via injected JavaScript evaluation) for flaky-free execution.
 * **Modular Configuration:** Browser initialization and teardown are decoupled using Pytest `conftest.py` fixtures with distinct session and function scopes.
 
