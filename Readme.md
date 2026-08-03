@@ -1,0 +1,31 @@
+# Playwright-Pytest Amazon Automation Framework
+
+An enterprise-grade UI automation framework built with **Python, Pytest, and Playwright**, demonstrating advanced web automation patterns against a highly dynamic e-commerce platform (Amazon.in). 
+
+## 🏗️ Architecture & Technical Highlights
+
+This project is structured using a strict **Page Object Model (POM)** and showcases solutions to common complex automation challenges:
+
+* **Dynamic Context Management:** Implements Playwright's `expect_page()` context managers to seamlessly intercept, capture, and switch execution states when Amazon forces search results into new browser tabs.
+* **Anti-Bot Mitigation:** Custom overrides for Playwright's `browser_context` (modifying the User-Agent and executing in headed mode with deliberate `slow_mo` delays) to bypass aggressive e-commerce scraping protections.
+* **Resilient Synchronization:** Avoids hard-coded sleeps (`time.sleep`) entirely. Utilizes Playwright's auto-waiting mechanisms and DOM state evaluations (e.g., waiting for dynamic cart counters to update via injected JavaScript evaluation) for flaky-free execution.
+* **Modular Configuration:** Browser initialization and teardown are decoupled using Pytest `conftest.py` fixtures with distinct session and function scopes.
+
+## 🛠️ Tech Stack
+
+* **Language:** Python 3.10+
+* **Core Tool:** Playwright for Python
+* **Test Runner:** Pytest
+
+## 📂 Project Structure
+
+```text
+amazon_automation/
+├── conftest.py                 # Core Playwright browser & context fixtures
+├── pages/
+│   └── home_page.py            # Amazon landing & search
+├── tests/
+│   └── test_amazon_cart.py     # E2E test execution flow
+├── results                     # Test Results html report
+├── pytest.ini                  # Pytest execution command, markers and logging config
+└── README.md
