@@ -16,7 +16,7 @@ jobs:
 
     steps:
     - name: Checkout Repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
 
     - name: Set up Python 3.12.0
       uses: actions/setup-python@v5
@@ -42,7 +42,7 @@ jobs:
       continue-on-error: true # Ensures artifacts upload even if a test fails
 
     - name: Upload Test Report
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v5
       if: always()
       with:
         name: pytest-html-report
