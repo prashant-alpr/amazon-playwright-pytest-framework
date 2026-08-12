@@ -23,10 +23,16 @@ This project is structured using a strict **Page Object Model (POM)** and showca
 ## 📂 Project Structure
 
 ```text
-amazon_automation/
+amazon_automation /
 ├── conftest.py                 # Core Playwright browser & context fixtures
+├── data /
+│   ├── cart_page_data.py       # Cart Page data
+│   ├── home_page_data.py       # Home page data
+├── locators /
+│   ├── cart_page_locators.py   # Cart Page locators
+│   ├── home_page_locators.py   # Home page locators
 ├── pages/
-│   └── home_page.py            # Amazon landing & search
+│   └── home_page.py            # Utilities and reusable methods
 ├── tests/
 │   └── test_amazon_cart.py     # E2E test execution flow
 ├── results                     # Test Results html report
