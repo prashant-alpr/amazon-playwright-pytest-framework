@@ -27,10 +27,10 @@ amazon_automation /
 ├── conftest.py                 # Core Playwright browser & context fixtures
 ├── data /
 │   ├── cart_page_data.py       # Cart Page data
-│   ├── home_page_data.py       # Home page data
+│   └── home_page_data.py       # Home page data
 ├── locators /
 │   ├── cart_page_locators.py   # Cart Page locators
-│   ├── home_page_locators.py   # Home page locators
+│   └── home_page_locators.py   # Home page locators
 ├── pages/
 │   └── home_page.py            # Utilities and reusable methods
 ├── tests/
